@@ -78,8 +78,9 @@ glob or `localhost`:
 
 `-d` replaces the default, so add `-d localhost` if you still want localhost.
 
-To make it permanent, list them in `~/.config/netdns.conf`
-(or `$XDG_CONFIG_HOME/netdns.conf`), separated by spaces, commas or new lines:
+To make it permanent, list them in `~/.config/netdns.conf` (or
+`$XDG_CONFIG_HOME/netdns.conf`, if you have that variable set), separated by spaces,
+commas or new lines:
 
     localhost
     # Google
