@@ -1,5 +1,7 @@
 # netdns
 
+[![Support netdns on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/sickl8)
+
 Runs a command in Termux with its DNS lookups to `localhost:53` answered by
 Android's own resolver (`netd`), so they follow the phone's Private DNS setting.
 No root needed.
